@@ -5,6 +5,8 @@ import androidx.compose.runtime.Composable
 import androidx.navigation3.runtime.NavEntry
 import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.ui.NavDisplay
+import br.com.rodroid.viajacents.presentation.features.login.LoginScreen
+import org.koin.androidx.compose.koinViewModel
 
 @Composable
 fun AppNavHost() {
@@ -16,7 +18,7 @@ fun AppNavHost() {
         entryProvider = { key ->
             when (key) {
                 Destination.Login -> NavEntry(key) {
-                    Text("Login")
+                    LoginScreen(koinViewModel())
                 }
                 else -> NavEntry(key) {
                     Text("Unknown destination")

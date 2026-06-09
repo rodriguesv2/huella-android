@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">ViajaCents</string>
+
+    <string name="login_title">Bem-vindo ao ViajaCents</string>
+    <string name="login_subtitle">Acesse sua conta para continuar</string>
+    
+    <string name="login_email_hint">E-mail</string>
+    <string name="login_password_hint">Senha</string>
+    <string name="login_forgot_password">Esqueci minha senha</string>
+    <string name="login_button">Entrar</string>
+    <string name="login_register_prompt">Novo por aqui?</string>
+    <string name="login_register_button">Criar conta</string>
 </resources>
