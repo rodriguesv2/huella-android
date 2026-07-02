@@ -10,4 +10,7 @@
     <string name="login_button">Entrar</string>
     <string name="login_register_prompt">Novo por aqui?</string>
     <string name="login_register_button">Criar conta</string>
+
+    <string name="signup_title">Crie sua conta</string>
+    <string name="signup_subtitle">Junte-se ao ViajaCents para começar sua jornada</string>
 </resources>
