@@ -1,7 +1,7 @@
 <resources>
-    <string name="app_name">ViajaCents</string>
+    <string name="app_name">Huella</string>
 
-    <string name="login_title">Bem-vindo ao ViajaCents</string>
+    <string name="login_title">Bem-vindo ao Huella</string>
     <string name="login_subtitle">Acesse sua conta para continuar</string>
     
     <string name="login_email_hint">E-mail</string>
@@ -12,5 +12,5 @@
     <string name="login_register_button">Criar conta</string>
 
     <string name="signup_title">Crie sua conta</string>
-    <string name="signup_subtitle">Junte-se ao ViajaCents para começar sua jornada</string>
+    <string name="signup_subtitle">Junte-se ao Huella para começar sua jornada</string>
 </resources>

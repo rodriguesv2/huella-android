@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ViajaCents"
+rootProject.name = "Huella"
 include(":app")
  

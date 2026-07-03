@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "br.com.rodroid.viajacents"
+    namespace = "br.com.rodroid.huella"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "br.com.rodroid.viajacents"
+        applicationId = "br.com.rodroid.huella"
         minSdk = 26
         targetSdk = 37
         versionCode = 1
